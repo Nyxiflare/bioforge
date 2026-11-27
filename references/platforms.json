@@ -1,0 +1,126 @@
+{
+  "_note": "Profile text limits as known on 2026-11-27. Platforms change these. When Claude can browse, it should confirm a limit on the platform's own help page before relying on it, and say when it couldn't. 'confidence' says how sure this file is.",
+  "checked": "2026-11-27",
+  "platforms": {
+    "x": {
+      "label": "X (Twitter) bio",
+      "limit": 160,
+      "confidence": "high",
+      "hashtags": "avoid",
+      "line_breaks": true,
+      "style": "One or two sharp lines. Personality beats credentials. No link (there is a separate link field)."
+    },
+    "x_name": {
+      "label": "X display name",
+      "limit": 50,
+      "confidence": "high",
+      "hashtags": "never",
+      "line_breaks": false,
+      "style": "Real name plus one keyword people search for, e.g. 'Sam Rivera | Product Design'."
+    },
+    "instagram": {
+      "label": "Instagram bio",
+      "limit": 150,
+      "confidence": "high",
+      "hashtags": "avoid",
+      "line_breaks": true,
+      "style": "Scanned, not read. Up to 3 short lines: what you do, proof, next step."
+    },
+    "instagram_name": {
+      "label": "Instagram name field",
+      "limit": 30,
+      "confidence": "medium",
+      "hashtags": "never",
+      "line_breaks": false,
+      "style": "Name plus a searchable topic word. The name field is searchable."
+    },
+    "threads": {
+      "label": "Threads bio",
+      "limit": 150,
+      "confidence": "medium",
+      "hashtags": "avoid",
+      "line_breaks": true,
+      "style": "Conversational, like Instagram but chattier."
+    },
+    "tiktok": {
+      "label": "TikTok bio",
+      "limit": 80,
+      "confidence": "high",
+      "hashtags": "avoid",
+      "line_breaks": true,
+      "style": "Very short. What people get from following, in a few words."
+    },
+    "linkedin_headline": {
+      "label": "LinkedIn headline",
+      "limit": 220,
+      "confidence": "high",
+      "hashtags": "avoid",
+      "line_breaks": false,
+      "style": "Outcome and audience first, job title second. Pipes are fine. Front-load: it is cut short in comments and search."
+    },
+    "linkedin_about": {
+      "label": "LinkedIn About",
+      "limit": 2600,
+      "confidence": "high",
+      "hashtags": "avoid",
+      "line_breaks": true,
+      "style": "First person, short paragraphs. The first two lines show before 'see more', so put the point there."
+    },
+    "github": {
+      "label": "GitHub bio",
+      "limit": 160,
+      "confidence": "high",
+      "hashtags": "never",
+      "line_breaks": false,
+      "style": "What you build and with what. Plain and specific."
+    },
+    "bluesky": {
+      "label": "Bluesky bio",
+      "limit": 256,
+      "confidence": "high",
+      "hashtags": "allowed",
+      "line_breaks": true,
+      "style": "Relaxed. Room for one extra detail."
+    },
+    "mastodon": {
+      "label": "Mastodon bio",
+      "limit": 500,
+      "confidence": "medium",
+      "hashtags": "allowed",
+      "line_breaks": true,
+      "style": "Hashtags here help people find you. Limit can differ by server."
+    },
+    "youtube": {
+      "label": "YouTube channel description",
+      "limit": 1000,
+      "confidence": "high",
+      "hashtags": "avoid",
+      "line_breaks": true,
+      "style": "What the channel is about, who it's for, and how often you upload. The first line shows in search."
+    },
+    "twitch": {
+      "label": "Twitch bio",
+      "limit": 300,
+      "confidence": "medium",
+      "hashtags": "avoid",
+      "line_breaks": false,
+      "style": "What you stream and the vibe of the chat."
+    },
+    "discord": {
+      "label": "Discord About Me",
+      "limit": 190,
+      "confidence": "medium",
+      "hashtags": "never",
+      "line_breaks": true,
+      "style": "Casual. What you're into and what to talk to you about."
+    },
+    "one_liner": {
+      "label": "One-liner (email signature, link-in-bio, intros)",
+      "limit": 100,
+      "confidence": "n/a",
+      "hashtags": "never",
+      "line_breaks": false,
+      "style": "One sentence you could say out loud. Under 15 words."
+    }
+  }
+}

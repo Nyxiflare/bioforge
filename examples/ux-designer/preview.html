@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bio Preview</title>
+<style>
+:root{--bg:#f6f6f4;--card:#fff;--ink:#1c1c1a;--muted:#6b6b66;--line:#e3e2dd;--ok:#1f7a4d;--warn:#9a6200;--err:#b3261e}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141413;--card:#1e1e1c;--ink:#ecebe6;--muted:#a3a29b;--line:#33332f;--ok:#5cc28f;--warn:#e0a63a;--err:#f08a80}}
+:root[data-theme="dark"]{--bg:#141413;--card:#1e1e1c;--ink:#ecebe6;--muted:#a3a29b;--line:#33332f;--ok:#5cc28f;--warn:#e0a63a;--err:#f08a80}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:32px 16px 64px}h1{font-size:24px;margin:0 0 4px}.sub{color:var(--muted);margin:0 0 28px}
+h2{font-size:16px;margin:32px 0 12px}.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.who{display:flex;gap:10px;align-items:center}.av{width:40px;height:40px;border-radius:50%;background:var(--line);flex:none}
+.nm{font-weight:600}.angle{color:var(--muted);font-size:13px}.bio{white-space:pre-wrap;overflow-wrap:anywhere;margin:0}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);margin-top:auto}
+.fits{color:var(--ok)}.borderline{color:var(--warn)}.over{color:var(--err)}
+ul{margin:0;padding-left:18px;font-size:13px;color:var(--muted)}
+button{font:inherit;font-size:13px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:4px 10px;cursor:pointer;min-height:32px}
+button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+</style></head><body><main>
+<h1>Bios for Priya Nair (example)</h1><p class="sub">Counts are visible characters. Each card says whether it fits by every counting method.</p>
+<h2>X (Twitter) bio</h2><div class="grid"><div class="card"><div class="who"><div class="av"></div><div><div class="nm">Priya Nair (example)</div><div class="angle">Outcome</div></div></div><p class="bio" id="b1">Fintech apps people actually understand. UX designer, 6 years.</p><div class="meta"><span class="fits">62/160 · fits</span><button data-i="b1">Copy</button></div></div><div class="card"><div class="who"><div class="av"></div><div><div class="nm">Priya Nair (example)</div><div class="angle">Identity</div></div></div><p class="bio" id="b2">UX designer in Bengaluru. I make money apps feel less scary. Newsletter for 3,000 design nerds.</p><div class="meta"><span class="fits">95/160 · fits</span><button data-i="b2">Copy</button></div></div><div class="card"><div class="who"><div class="av"></div><div><div class="nm">Priya Nair (example)</div><div class="angle">Personality</div></div></div><p class="bio" id="b3">I read banking app reviews for fun, then fix what people complain about. Fintech UX, 6 years. Open to freelance.</p><div class="meta"><span class="fits">112/160 · fits</span><button data-i="b3">Copy</button></div></div></div><h2>Instagram bio</h2><div class="grid"><div class="card"><div class="who"><div class="av"></div><div><div class="nm">Priya Nair (example)</div><div class="angle">Outcome</div></div></div><p class="bio" id="b4">Fintech UX that people get
+6 years designing money apps
+Freelance spots open ↓</p><div class="meta"><span class="fits">78/150 · fits</span><button data-i="b4">Copy</button></div></div><div class="card"><div class="who"><div class="av"></div><div><div class="nm">Priya Nair (example)</div><div class="angle">Identity</div></div></div><p class="bio" id="b5">UX designer · Bengaluru
+Making money apps less scary
+3,000 read my newsletter ↓</p><div class="meta"><span class="fits">79/150 · fits</span><button data-i="b5">Copy</button></div></div><div class="card"><div class="who"><div class="av"></div><div><div class="nm">Priya Nair (example)</div><div class="angle">Personality</div></div></div><p class="bio" id="b6">I read banking app reviews for fun
+Then I redesign the screens
+Fintech UX, 6 years</p><div class="meta"><span class="fits">82/150 · fits</span><button data-i="b6">Copy</button></div></div></div><h2>LinkedIn headline</h2><div class="grid"><div class="card"><div class="who"><div class="av"></div><div><div class="nm">Priya Nair (example)</div><div class="angle">Outcome</div></div></div><p class="bio" id="b7">I design fintech apps people understand on the first try | UX designer, 6 years | Open to freelance projects</p><div class="meta"><span class="fits">108/220 · fits</span><button data-i="b7">Copy</button></div></div><div class="card"><div class="who"><div class="av"></div><div><div class="nm">Priya Nair (example)</div><div class="angle">Identity</div></div></div><p class="bio" id="b8">Fintech UX designer | 6 years making money apps simpler | Writer of a design newsletter with 3,000 readers</p><div class="meta"><span class="fits">106/220 · fits</span><button data-i="b8">Copy</button></div></div><div class="card"><div class="who"><div class="av"></div><div><div class="nm">Priya Nair (example)</div><div class="angle">Personality</div></div></div><p class="bio" id="b9">UX designer who reads banking app complaints for fun, then fixes them | Fintech, 6 years | Bengaluru</p><div class="meta"><span class="fits">100/220 · fits</span><button data-i="b9">Copy</button></div></div></div><h2>X display name</h2><div class="grid"><div class="card"><div class="who"><div class="av"></div><div><div class="nm">Priya Nair (example)</div><div class="angle">Searchable</div></div></div><p class="bio" id="b10">Priya Nair | Fintech UX</p><div class="meta"><span class="fits">23/50 · fits</span><button data-i="b10">Copy</button></div></div></div>
+</main>
+<script>
+document.querySelectorAll('button[data-i]').forEach(function(b){b.addEventListener('click',function(){
+var t=document.getElementById(b.dataset.i).textContent;
+(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied'},function(){b.textContent='Select and copy'});
+setTimeout(function(){b.textContent='Copy'},1500);});});
+</script></body></html>
