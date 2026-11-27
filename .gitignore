@@ -1,4 +1,4 @@
 __pycache__/
 *.pyc
-bio-preview.html
-bios.json
+/bio-preview.html
+/bios.json

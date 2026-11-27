@@ -1,0 +1,67 @@
+{
+  "name": "Priya Nair (example)",
+  "vibe": "Casual",
+  "facts": "UX designer, 6 years, fintech apps, Bengaluru, writes a design newsletter with 3,000 readers, wants freelance clients, reads banking app reviews in her spare time and fixes what people complain about",
+  "bios": [
+    {
+      "platform": "x",
+      "variants": [
+        {
+          "angle": "Outcome",
+          "text": "Fintech apps people actually understand. UX designer, 6 years."
+        },
+        {
+          "angle": "Identity",
+          "text": "UX designer in Bengaluru. I make money apps feel less scary. Newsletter for 3,000 design nerds."
+        },
+        {
+          "angle": "Personality",
+          "text": "I read banking app reviews for fun, then fix what people complain about. Fintech UX, 6 years. Open to freelance."
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "variants": [
+        {
+          "angle": "Outcome",
+          "text": "Fintech UX that people get\n6 years designing money apps\nFreelance spots open ↓"
+        },
+        {
+          "angle": "Identity",
+          "text": "UX designer · Bengaluru\nMaking money apps less scary\n3,000 read my newsletter ↓"
+        },
+        {
+          "angle": "Personality",
+          "text": "I read banking app reviews for fun\nThen I redesign the screens\nFintech UX, 6 years"
+        }
+      ]
+    },
+    {
+      "platform": "linkedin_headline",
+      "variants": [
+        {
+          "angle": "Outcome",
+          "text": "I design fintech apps people understand on the first try | UX designer, 6 years | Open to freelance projects"
+        },
+        {
+          "angle": "Identity",
+          "text": "Fintech UX designer | 6 years making money apps simpler | Writer of a design newsletter with 3,000 readers"
+        },
+        {
+          "angle": "Personality",
+          "text": "UX designer who reads banking app complaints for fun, then fixes them | Fintech, 6 years | Bengaluru"
+        }
+      ]
+    },
+    {
+      "platform": "x_name",
+      "variants": [
+        {
+          "angle": "Searchable",
+          "text": "Priya Nair | Fintech UX"
+        }
+      ]
+    }
+  ]
+}

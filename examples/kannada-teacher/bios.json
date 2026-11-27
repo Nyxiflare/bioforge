@@ -1,0 +1,17 @@
+{
+  "name": "Example teacher",
+  "vibe": "Warm",
+  "facts": "teaches Kannada to kids online, 4 years, about 200 students, mom of twins, wants bookings for a free trial class. Bio in Kannada and English.",
+  "bios": [
+    {"platform": "instagram", "variants": [
+      {"angle": "Outcome", "text": "Kannada for kids, made fun 🌼\n200 students learning online\nFree trial class ↓"},
+      {"angle": "Identity", "text": "ಮಕ್ಕಳಿಗೆ ಕನ್ನಡ ಪಾಠ 🌼\n4 ವರ್ಷ, 200 ವಿದ್ಯಾರ್ಥಿಗಳು\nಉಚಿತ ಟ್ರಯಲ್ ಕ್ಲಾಸ್ ↓"},
+      {"angle": "Personality", "text": "Mom of twins, so I know short attention spans\nKannada classes kids actually enjoy\nBook a free class ↓"}
+    ]},
+    {"platform": "tiktok", "variants": [
+      {"angle": "Outcome", "text": "Kannada for kids, one fun word at a time 🌼"},
+      {"angle": "Identity", "text": "ಮಕ್ಕಳಿಗಾಗಿ ಕನ್ನಡ · 200 ವಿದ್ಯಾರ್ಥಿಗಳು"},
+      {"angle": "Personality", "text": "Twin mom teaching Kannada to kids online"}
+    ]}
+  ]
+}
